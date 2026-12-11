@@ -1,8 +1,8 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "productName": "Cotizador Integral",
-  "publishedAt": "2026-12-10T22:57:19.261Z",
+  "publishedAt": "2026-12-11T02:33:14.138Z",
   "downloadUrl": "https://github.com/RaulBMos/cotizador-descargas/releases/download/latest/Cotizador-Integral-Setup.exe",
-  "sha256": "f66e08b08e1d5b9a8f8755e00e096185d6a5b904572a91fda2fd626c1817c950",
-  "sizeBytes": 3584016
+  "sha256": "34c5e32ef954514f78723399fc4cacca00517b0e786a7deb6791932ea728d9f6",
+  "sizeBytes": 3583288
 }
